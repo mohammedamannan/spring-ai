@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.springframework.ai.mcp.server.autoconfigure;
+package org.springframework.ai.mcp.server.common.autoconfigure.properties;
 
 import java.time.Duration;
 
@@ -23,6 +23,8 @@ import org.springframework.util.Assert;
 
 /**
  * @author Christian Tzolov
+ * @see org.springframework.ai.mcp.server.autoconfigure.McpServerSseWebFluxAutoConfiguration
+ * @see org.springframework.ai.mcp.server.autoconfigure.McpServerSseWebMvcAutoConfiguration
  */
 @ConfigurationProperties(McpServerSseProperties.CONFIG_PREFIX)
 public class McpServerSseProperties {
